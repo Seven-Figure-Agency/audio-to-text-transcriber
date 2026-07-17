@@ -1,0 +1,31 @@
+# Transcription outputs — don't commit anyone's transcripts or audio
+*.txt
+*.srt
+*.vtt
+*.json
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.aac
+*.ogg
+*.opus
+*.mp4
+*.mov
+*.m4v
+*.webm
+
+# ...but DO keep the repo's own docs
+!README.md
+!REQUIREMENTS.md
+!AGENTS.md
+!CLAUDE.md
+!optional-diarization/README.md
+!optional-diarization/requirements.txt
+
+# Python / tooling cruft
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

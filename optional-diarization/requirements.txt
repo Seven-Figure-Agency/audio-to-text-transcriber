@@ -1,0 +1,5 @@
+# Optional diarization dependencies (only needed if you want speaker labels).
+# Install with:  pip install -r requirements.txt
+pyannote.audio>=4.0
+torch>=2.2
+torchaudio>=2.2
